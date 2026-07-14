@@ -1,1 +1,1 @@
-# SKYNETVPN
+# SkynetVPN
